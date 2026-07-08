@@ -2,7 +2,6 @@
 {
     internal class Program
     {
-        // Делегат
         delegate bool NumberDelegate(int number);
 
         static void ShowNumbers(int[] array, NumberDelegate method)
